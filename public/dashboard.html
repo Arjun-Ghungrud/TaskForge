@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Task Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <h2>Task Management Dashboard</h2>
+    <button class="logout-btn" id="logoutBtn">Logout</button>
+  </div>
+
+  <div class="container">
+
+    <form class="add-task-form" id="addTaskForm">
+      <input type="text" id="empName" placeholder="Employee Name" required />
+      <input type="text" id="taskTitle" placeholder="Task Title" required />
+      <button type="submit">Add Task</button>
+    </form>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Employee Name</th>
+          <th>Title</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="taskTableBody">
+        <!-- Rows inserted dynamically by dashboard.js -->
+      </tbody>
+    </table>
+
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
